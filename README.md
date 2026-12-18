@@ -4,6 +4,12 @@
 
 > 本站是学习交流性质的校园影像展示，**不是**六安职业技术学院官方网站，也与原作者、学校及 720YUN 无隶属关系。全景影像版权归原作者所有。
 
+## 在线访问
+
+**https://qing071548.github.io/Lvtc-School/**
+
+源码仓库：[qing071548/Lvtc-School](https://github.com/qing071548/Lvtc-School) · 已通过 GitHub Pages 发布（`main` 分支根目录）。电脑和手机打开上面的网址即可直接观看，无需安装任何软件。
+
 ![云上六职 · 南大门](docs/preview-south-gate.jpg)
 
 ![WASD 无人机飞行](docs/preview-flight.jpg)
