@@ -1,0 +1,14 @@
+# Local caches, dependencies and verification output
+.tmp/
+gongj/node_modules/
+gongj/.npm-cache/
+gongj/.pip-cache/
+gongj/pydeps/
+gongj/__pycache__/
+public/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log

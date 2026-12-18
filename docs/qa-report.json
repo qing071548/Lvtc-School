@@ -1,0 +1,2174 @@
+{
+  "startedAt": "2026-12-18T11:53:51.511Z",
+  "base": "http://127.0.0.1:4173/",
+  "runs": [
+    {
+      "name": "deep-link",
+      "console": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "steps": [
+        {
+          "step": "deep-link",
+          "scene": "lake",
+          "view": {
+            "h": -82,
+            "v": -20,
+            "fov": 72,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "06 圆梦湖",
+          "title": "圆梦湖",
+          "visibleHotspots": 2,
+          "hotspotLabels": [
+            "知行楼",
+            "西门"
+          ],
+          "hotspots": 6,
+          "introLeaving": false,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "desktop-1440x900",
+      "console": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "steps": [
+        {
+          "step": "intro",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": false
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": false,
+          "introHidden": false,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "entered",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "flight-W",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": -2,
+            "y": 0,
+            "z": 0.81,
+            "roll": 0,
+            "active": true,
+            "keys": [
+              "KeyW"
+            ]
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "flight-D",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": -4.91,
+            "y": 0,
+            "z": 0.2,
+            "roll": 0.038,
+            "active": true,
+            "keys": [
+              "KeyD"
+            ]
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "flight-Q",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": -5.09,
+            "y": -1.03,
+            "z": -0.24,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "flight-QE",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": -5.09,
+            "y": -0.02,
+            "z": -0.24,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "flight-boost",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": -6.78,
+            "y": 0.04,
+            "z": 0.44,
+            "roll": 0,
+            "active": true,
+            "keys": [
+              "ShiftLeft",
+              "KeyW"
+            ]
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "flight-reset",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          },
+          "flight0": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          }
+        },
+        {
+          "step": "drag",
+          "before": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "after": {
+            "h": -86.06933333333336,
+            "v": -2.0053333333333327,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          }
+        },
+        {
+          "step": "wheel",
+          "after": {
+            "h": -86.06933333333336,
+            "v": -2.0053333333333327,
+            "fov": 50.46677426621169,
+            "auto": false,
+            "entered": true
+          }
+        },
+        {
+          "step": "reset",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "next-button→zhixing",
+          "scene": "zhixing",
+          "view": {
+            "h": -116,
+            "v": -8,
+            "fov": 74,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "02 知行楼",
+          "title": "知行楼",
+          "visibleHotspots": 2,
+          "hotspotLabels": [
+            "田径场",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "goTo:south-gate",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "goTo:zhixing",
+          "scene": "zhixing",
+          "view": {
+            "h": -116,
+            "v": -8,
+            "fov": 74,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "02 知行楼",
+          "title": "知行楼",
+          "visibleHotspots": 2,
+          "hotspotLabels": [
+            "田径场",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "goTo:qingtong",
+          "scene": "qingtong",
+          "view": {
+            "h": 10,
+            "v": -9,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "03 青桐园",
+          "title": "青桐园",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "goTo:zhiqin",
+          "scene": "zhiqin",
+          "view": {
+            "h": -45,
+            "v": -14,
+            "fov": 70,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "04 志勤楼",
+          "title": "志勤楼",
+          "visibleHotspots": 1,
+          "hotspotLabels": [
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 381,
+              "w": 418,
+              "h": 367
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "goTo:track",
+          "scene": "track",
+          "view": {
+            "h": -52,
+            "v": -16,
+            "fov": 72,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "05 田径场",
+          "title": "田径场",
+          "visibleHotspots": 1,
+          "hotspotLabels": [
+            "西门"
+          ],
+          "hotspots": 4,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "goTo:lake",
+          "scene": "lake",
+          "view": {
+            "h": -82,
+            "v": -20,
+            "fov": 72,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "06 圆梦湖",
+          "title": "圆梦湖",
+          "visibleHotspots": 2,
+          "hotspotLabels": [
+            "知行楼",
+            "西门"
+          ],
+          "hotspots": 6,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "goTo:west-gate",
+          "scene": "west-gate",
+          "view": {
+            "h": 0,
+            "v": -22,
+            "fov": 72,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "07 西门",
+          "title": "西门",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "dock-click→south-gate",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 3,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖",
+            "西门"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "hotspot-click:青桐园\n      飞往",
+          "scene": "qingtong",
+          "view": {
+            "h": 10,
+            "v": -9,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "03 青桐园",
+          "title": "青桐园",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "auto-on",
+          "scene": "qingtong",
+          "view": {
+            "h": 10.6,
+            "v": -9,
+            "fov": 68,
+            "auto": true,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "03 青桐园",
+          "title": "青桐园",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          },
+          "auto": true
+        },
+        {
+          "step": "about-open",
+          "scene": "qingtong",
+          "view": {
+            "h": 10.9,
+            "v": -9,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "03 青桐园",
+          "title": "青桐园",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "is-modal-open",
+          "dialogOpen": true,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        },
+        {
+          "step": "about-closed",
+          "scene": "qingtong",
+          "view": {
+            "h": 10.9,
+            "v": -9,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "03 青桐园",
+          "title": "青桐园",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1440,
+            "h": 900
+          },
+          "scroll": {
+            "bodyW": 1440,
+            "docW": 1440,
+            "h": 900
+          },
+          "rects": {
+            "dock": {
+              "x": 339,
+              "y": 785,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 46,
+              "y": 357,
+              "w": 418,
+              "h": 391
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 99
+            },
+            "rail": {
+              "x": 1312,
+              "y": 329,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 1190,
+              "y": 688,
+              "w": 214,
+              "h": 86
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "mobile-390x844",
+      "console": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "steps": [
+        {
+          "step": "mobile-intro",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 89.2,
+            "auto": false,
+            "entered": false
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": false,
+          "introHidden": false,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scroll": {
+            "bodyW": 390,
+            "docW": 390,
+            "h": 844
+          },
+          "rects": {
+            "dock": {
+              "x": 10,
+              "y": 767,
+              "w": 370,
+              "h": 67
+            },
+            "spot": {
+              "x": 10,
+              "y": 468,
+              "w": 370,
+              "h": 274
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 70
+            },
+            "rail": {
+              "x": 201,
+              "y": 67,
+              "w": 177,
+              "h": 41
+            },
+            "flightHud": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            }
+          }
+        },
+        {
+          "step": "mobile-entered",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 89.2,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 2,
+          "hotspotLabels": [
+            "青桐园",
+            "圆梦湖"
+          ],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scroll": {
+            "bodyW": 390,
+            "docW": 390,
+            "h": 844
+          },
+          "rects": {
+            "dock": {
+              "x": 10,
+              "y": 767,
+              "w": 370,
+              "h": 67
+            },
+            "spot": {
+              "x": 10,
+              "y": 468,
+              "w": 370,
+              "h": 274
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 70
+            },
+            "rail": {
+              "x": 201,
+              "y": 67,
+              "w": 177,
+              "h": 41
+            },
+            "flightHud": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            }
+          }
+        },
+        {
+          "step": "mobile-lake",
+          "scene": "lake",
+          "view": {
+            "h": -82,
+            "v": -20,
+            "fov": 94.5,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "06 圆梦湖",
+          "title": "圆梦湖",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 6,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scroll": {
+            "bodyW": 390,
+            "docW": 390,
+            "h": 844
+          },
+          "rects": {
+            "dock": {
+              "x": 10,
+              "y": 767,
+              "w": 370,
+              "h": 67
+            },
+            "spot": {
+              "x": 10,
+              "y": 468,
+              "w": 370,
+              "h": 274
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 70
+            },
+            "rail": {
+              "x": 201,
+              "y": 67,
+              "w": 177,
+              "h": 41
+            },
+            "flightHud": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            }
+          }
+        },
+        {
+          "step": "mobile-about",
+          "scene": "lake",
+          "view": {
+            "h": -82,
+            "v": -20,
+            "fov": 94.5,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "webgl",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "06 圆梦湖",
+          "title": "圆梦湖",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 6,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "is-modal-open",
+          "dialogOpen": true,
+          "viewport": {
+            "w": 390,
+            "h": 844
+          },
+          "scroll": {
+            "bodyW": 390,
+            "docW": 390,
+            "h": 844
+          },
+          "rects": {
+            "dock": {
+              "x": 10,
+              "y": 767,
+              "w": 370,
+              "h": 67
+            },
+            "spot": {
+              "x": 10,
+              "y": 468,
+              "w": 370,
+              "h": 274
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 70
+            },
+            "rail": {
+              "x": 201,
+              "y": 67,
+              "w": 177,
+              "h": 41
+            },
+            "flightHud": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "fallback",
+      "console": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": [],
+      "steps": [
+        {
+          "step": "fallback-entered",
+          "scene": "south-gate",
+          "view": {
+            "h": -112,
+            "v": -4,
+            "fov": 68,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "fallback",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "01 南门",
+          "title": "南大门",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 5,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "no-webgl",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1280,
+            "h": 800
+          },
+          "scroll": {
+            "bodyW": 1280,
+            "docW": 1280,
+            "h": 800
+          },
+          "rects": {
+            "dock": {
+              "x": 259,
+              "y": 685,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 41,
+              "y": 264,
+              "w": 418,
+              "h": 384
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1280,
+              "h": 99
+            },
+            "rail": {
+              "x": 1156,
+              "y": 279,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            }
+          }
+        },
+        {
+          "step": "fallback-track",
+          "scene": "track",
+          "view": {
+            "h": -52,
+            "v": -16,
+            "fov": 72,
+            "auto": false,
+            "entered": true
+          },
+          "mode": "fallback",
+          "flight": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "roll": 0,
+            "active": false,
+            "keys": []
+          },
+          "activeStop": "05 田径场",
+          "title": "田径场",
+          "visibleHotspots": 0,
+          "hotspotLabels": [],
+          "hotspots": 4,
+          "introLeaving": true,
+          "introHidden": true,
+          "bodyClass": "no-webgl",
+          "dialogOpen": false,
+          "viewport": {
+            "w": 1280,
+            "h": 800
+          },
+          "scroll": {
+            "bodyW": 1280,
+            "docW": 1280,
+            "h": 800
+          },
+          "rects": {
+            "dock": {
+              "x": 259,
+              "y": 685,
+              "w": 762,
+              "h": 93
+            },
+            "spot": {
+              "x": 41,
+              "y": 264,
+              "w": 418,
+              "h": 384
+            },
+            "topbar": {
+              "x": 0,
+              "y": 0,
+              "w": 1280,
+              "h": 99
+            },
+            "rail": {
+              "x": 1156,
+              "y": 279,
+              "w": 92,
+              "h": 242
+            },
+            "flightHud": {
+              "x": 0,
+              "y": 0,
+              "w": 0,
+              "h": 0
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

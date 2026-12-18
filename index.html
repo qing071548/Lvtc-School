@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#071411" />
+    <meta name="color-scheme" content="dark" />
+    <title>云上六职 · 六安职业技术学院全景漫游</title>
+    <meta
+      name="description"
+      content="从南大门出发，360° 云端漫游六安职业技术学院。七组 2026 年秋日航拍全景，串起知行楼、青桐园、志勤楼、田径场、圆梦湖与西门。"
+    />
+    <meta property="og:title" content="云上六职 · 六安职业技术学院全景漫游" />
+    <meta
+      property="og:description"
+      content="从南大门出发，在云端重新认识这座校园。360° 航拍全景，七站连贯漫游。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/og-cover.jpg" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preload" href="assets/fonts/serif-sc.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/sans-sc.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/panos/south-gate/preview.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="is-loading">
+    <div class="fallback-bg" id="fallback" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main class="stage" id="stage" aria-label="六安职业技术学院 360 度全景">
+      <div class="atmosphere" aria-hidden="true"></div>
+      <div class="hotspots" id="hotspots" aria-label="实景漫游标签"></div>
+    </main>
+
+    <div class="veil" id="veil" aria-hidden="true">
+      <div class="veil__bg" id="veil-bg"></div>
+      <div class="veil__content">
+        <p class="veil__eyebrow">ON THE WAY</p>
+        <p class="veil__title" id="veil-title">前往下一站</p>
+        <div class="veil__bar"></div>
+      </div>
+    </div>
+
+    <header class="topbar" id="topbar">
+      <button class="brand" id="brand-btn" type="button" aria-label="云上六职 · 回到南大门">
+        <span class="brand__seal" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <circle cx="24" cy="24" r="22.4" stroke="currentColor" stroke-width="1" opacity=".75" />
+            <path d="M12.8 29.2c2.8-6.8 6.6-10.1 11.2-10.1s8.4 3.3 11.2 10.1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M10.3 32.8h27.4" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".8" />
+            <path d="M14 36.4c3.2-1.5 6.4-1.5 10 0s6.8 1.5 10 0" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" opacity=".8" />
+            <path d="M24 13.6v3.2" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" />
+            <circle cx="24" cy="11.9" r="1.4" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">云上六职</span>
+          <span class="brand__sub">LU'AN VOCATIONAL &amp; TECHNICAL COLLEGE</span>
+        </span>
+      </button>
+
+      <div class="topbar__right">
+        <span class="season-chip"><i aria-hidden="true"></i><span>校园数字影像志</span><b>2026 · 秋</b></span>
+        <button class="pill-button" id="about-btn" type="button" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <path d="M12 11v5.2M12 7.7v.2" stroke-linecap="round" />
+          </svg>
+          <span>影像志</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="spot" id="spot" aria-live="polite" aria-atomic="true">
+      <span class="spot__ghost" id="spot-ghost" aria-hidden="true">01</span>
+      <div class="spot__head">
+        <span class="spot__count"><span class="spot__count-line" aria-hidden="true"></span><b id="spot-current">01</b><span>/</span><span id="spot-total">07</span></span>
+        <span class="spot__chapter" id="spot-chapter">CHAPTER 01 · 启程</span>
+      </div>
+      <p class="spot__en" id="spot-en">SOUTH GATE · LOTUS POND</p>
+      <h1 class="spot__title" id="spot-title">南大门</h1>
+      <p class="spot__place">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="M12 21s6.5-5.6 6.5-11a6.5 6.5 0 1 0-13 0c0 5.4 6.5 11 6.5 11Z" />
+          <circle cx="12" cy="10" r="2.1" />
+        </svg>
+        <span id="spot-place">南门广场 · 荷花池</span>
+      </p>
+      <p class="spot__desc" id="spot-desc"></p>
+      <div class="spot__tags" id="spot-tags" aria-label="画面关键词"></div>
+      <div class="spot__actions">
+        <button class="next-btn" id="next-btn" type="button">
+          <span class="next-btn__text">
+            <span class="next-btn__kicker" id="next-kicker">NEXT STOP</span>
+            <span class="next-btn__name" id="next-title">知行楼</span>
+          </span>
+          <span class="next-btn__arrow" id="next-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h13M13 7l5 5-5 5" />
+            </svg>
+          </span>
+        </button>
+        <button class="ghost-btn" id="reset-view-btn" type="button" title="回到本画面的初始视角">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.1" />
+            <path d="M12 3v3M12 18v3M3 12h3M18 12h3" stroke-linecap="round" />
+          </svg>
+          <span>复位</span>
+        </button>
+      </div>
+    </section>
+
+    <aside class="rail" aria-label="视角控制">
+      <div class="compass" id="compass" role="img" aria-label="当前朝向：北 000 度">
+        <div class="compass__dial" id="compass-dial" aria-hidden="true">
+          <span class="compass__card compass__card--n">N</span>
+          <span class="compass__card compass__card--e">E</span>
+          <span class="compass__card compass__card--s">S</span>
+          <span class="compass__card compass__card--w">W</span>
+        </div>
+        <span class="compass__pointer" aria-hidden="true"></span>
+        <span class="compass__hub" aria-hidden="true"></span>
+        <span class="compass__bearing" id="bearing">北 · 000°</span>
+      </div>
+
+      <div class="rail__tools">
+        <button class="tool" id="auto-btn" type="button" aria-pressed="false" title="自动环视">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 12a8 8 0 1 1-2.4-5.7" />
+            <path d="M20 4.5v4.7h-4.7" />
+          </svg>
+          <span>环视</span>
+        </button>
+        <button class="tool" id="reset-tool-btn" type="button" title="复位当前视角">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3" />
+            <path d="M12 3v3.5M12 17.5V21M3 12h3.5M17.5 12H21" />
+          </svg>
+          <span>复位</span>
+        </button>
+        <button class="tool" id="fullscreen-btn" type="button" title="全屏浏览">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" />
+          </svg>
+          <span>全屏</span>
+        </button>
+      </div>
+    </aside>
+
+    <aside class="flight-hud" id="flight-hud" aria-label="键盘无人机操作：W A S D 水平飞行，Q E 升降，Shift 加速">
+      <div class="flight-hud__head">
+        <span class="flight-hud__signal" aria-hidden="true"></span>
+        <span class="flight-hud__title">无人机视角</span>
+        <span class="flight-hud__state" id="flight-state">按 WASD 起飞</span>
+      </div>
+      <div class="flight-hud__row">
+        <span class="flight-hud__keys" aria-hidden="true"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>
+        <span>水平飞行</span>
+      </div>
+      <div class="flight-hud__row">
+        <span class="flight-hud__keys" aria-hidden="true"><kbd>Q</kbd><kbd>E</kbd></span>
+        <span>下降 / 上升</span>
+        <span class="flight-hud__boost"><kbd>Shift</kbd> 加速</span>
+      </div>
+    </aside>
+
+    <nav class="dock" id="dock" aria-label="漫游路线">
+      <button class="dock__arrow" id="prev-btn" type="button" aria-label="上一站">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14.5 6 8.5 12l6 6" />
+        </svg>
+      </button>
+      <ol class="dock__list" id="dock-list"></ol>
+      <button class="dock__arrow" id="next-dock-btn" type="button" aria-label="下一站">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9.5 6 6 6-6 6" />
+        </svg>
+      </button>
+    </nav>
+
+    <section class="intro" id="intro" aria-label="云上六职 · 片头">
+      <div class="intro__bg" aria-hidden="true"></div>
+      <div class="intro__shade" aria-hidden="true"></div>
+      <div class="intro__orbit" aria-hidden="true">
+        <svg viewBox="0 0 600 600" fill="none">
+          <circle cx="300" cy="300" r="286" stroke="rgba(244,237,221,.12)" stroke-width="1" stroke-dasharray="2 9" />
+          <circle cx="300" cy="300" r="238" stroke="rgba(220,181,116,.4)" stroke-width="1" />
+          <circle cx="300" cy="300" r="180" stroke="rgba(244,237,221,.12)" stroke-width="1" stroke-dasharray="1 7" />
+          <path d="M300 62v-12M300 550v-12M62 300H50M550 300h-12" stroke="rgba(220,181,116,.55)" stroke-width="1.2" />
+          <g class="orbit__dots">
+            <circle cx="300" cy="62" r="7" fill="#ecd09c" />
+            <circle cx="300" cy="62" r="16" stroke="rgba(236,208,156,.32)" stroke-width="1" />
+            <circle cx="300" cy="62" r="4" fill="#f4eddd" transform="rotate(48 300 300)" />
+            <circle cx="300" cy="62" r="4" fill="#f4eddd" transform="rotate(97 300 300)" />
+            <circle cx="300" cy="62" r="4" fill="#f4eddd" transform="rotate(147 300 300)" />
+            <circle cx="300" cy="62" r="4" fill="#f4eddd" transform="rotate(199 300 300)" />
+            <circle cx="300" cy="62" r="4" fill="#f4eddd" transform="rotate(248 300 300)" />
+            <circle cx="300" cy="62" r="4" fill="#f4eddd" transform="rotate(302 300 300)" />
+          </g>
+          <path d="M300 38v-7M524 420l6 3M76 420l-6 3" stroke="rgba(244,237,221,.35)" stroke-width="1" />
+        </svg>
+        <span class="orbit__label">皖西<em>LU'AN · ANHUI</em></span>
+      </div>
+
+      <header class="intro__top">
+        <span class="intro__top-brand">
+          <svg viewBox="0 0 48 48" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+            <circle cx="24" cy="24" r="22" />
+            <path d="M13 29c2.8-6.8 6.6-10.1 11-10.1s8.2 3.3 11 10.1M10.5 32.8h27" stroke-linecap="round" />
+          </svg>
+          <span>六安职业技术学院</span>
+        </span>
+        <span class="intro__top-right">CAMPUS DIGITAL FILM · VOL. 01</span>
+      </header>
+
+      <div class="intro__body">
+        <p class="intro__eyebrow">A CINEMATIC CAMPUS TOUR · 2026</p>
+        <h1 class="intro__title"><span>云上</span><span class="gold">六职</span></h1>
+        <p class="intro__sub">从南大门出发，<br />在云端，重新认识这座校园。</p>
+        <p class="intro__stats">
+          <span><b>07</b> 个机位</span>
+          <span><b>360°</b> 自由环视</span>
+          <span><b>2026</b> 秋日影像</span>
+        </p>
+        <div class="intro__begin">
+          <button class="intro__cta" id="enter-btn" type="button" disabled>
+            <span id="enter-label">正在展开画卷</span>
+            <span class="intro__cta-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h13M13 7l5 5-5 5" />
+              </svg>
+            </span>
+          </button>
+          <p class="intro__hint" id="intro-hint">进入后可 WASD 飞行 · 拖动环视 · 滚轮缩放</p>
+        </div>
+        <p class="intro__error" id="intro-error" role="alert" hidden></p>
+      </div>
+
+      <div class="intro__progress" role="progressbar" aria-label="影像载入进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="8" id="intro-progressbar">
+        <span id="intro-progress"></span>
+      </div>
+      <footer class="intro__foot">
+        <span>南大门 · 荷花池 · 圆梦湖 · 西门</span>
+        <span>影像原作 / 婉兮 · 720YUN</span>
+      </footer>
+    </section>
+
+    <dialog class="modal" id="about-dialog" aria-labelledby="about-title">
+      <button class="modal__close" id="about-close" type="button" aria-label="关闭影像志">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+      <div class="modal__panel">
+        <div class="modal__media">
+          <img src="assets/panos/zhixing/thumb.jpg" alt="从云端俯瞰知行楼、圆梦湖与六职校园" loading="lazy" />
+          <div class="modal__caption">
+            <span>COVER SHOT · 2026 秋</span>
+            <strong>一湖一园，<br />一程山水。</strong>
+          </div>
+        </div>
+        <div class="modal__content">
+          <p class="modal__eyebrow">ABOUT THE PROJECT · 影像志</p>
+          <h2 id="about-title">把一座校园，<br />装进一方屏幕。</h2>
+          <p class="modal__lead">
+            《云上六职》以 2026 年秋日上空的七组航拍全景为底本，把南大门、知行楼、青桐园、志勤楼、田径场、圆梦湖与西门，串成一条从南向北、再回望西门的完整路线。
+          </p>
+          <div class="modal__facts" aria-label="项目数据">
+            <div class="fact"><b>7</b><span>精选机位</span></div>
+            <div class="fact"><b>360°</b><span>自由环视</span></div>
+            <div class="fact"><b>2026</b><span>秋日影像</span></div>
+          </div>
+          <section class="modal__section">
+            <h3>影像来源</h3>
+            <p>
+              720YUN 全景作品《2026年入秋的六安职业技术学院》<br />
+              摄影 / 婉兮　·　发布 2026.09.02　·　更新 2026.09.13
+            </p>
+            <a class="text-link" href="https://www.720yun.com/vr/2f6je0wyrw1" target="_blank" rel="noopener noreferrer">查看影像原作 <span aria-hidden="true">↗</span></a>
+          </section>
+          <section class="modal__section">
+            <h3>关于六安职业技术学院</h3>
+            <p>
+              学校位于安徽省六安市，校园占地近千亩，是公开资料中的“国家 AAA 级景区校园”，设有 7 个二级学院、41 个专业，全日制在校生近 1.6 万人。校情数据引自学校官网，具体以官方最新发布为准。
+            </p>
+          </section>
+          <section class="modal__section">
+            <h3>我们做了什么</h3>
+            <p>
+              从原作中选取七组代表性机位，把原始立方体的六个面重新投影为等距柱状全景，统一色彩与锐度；再依据真实方位，重排漫游顺序、重建站点导航与方向罗盘，让每一次转向都与校园实景对应。
+            </p>
+          </section>
+          <p class="modal__fine">
+            本站为学习交流性质的校园影像展示，非学校官方网站，与原作者、学校及 720YUN 无隶属关系。全景影像版权归原作者所有；校名、校情数据与链接仅作介绍之用。如需转载或商用，请遵循来源平台规则并联系原作者授权。
+          </p>
+          <div class="modal__links">
+            <a class="text-link" href="https://www.lvtc.edu.cn" target="_blank" rel="noopener noreferrer">学校官网 <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://www.720yun.com/vr/2f6je0wyrw1" target="_blank" rel="noopener noreferrer">720YUN 原作 <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://www.720pai.net/tour/1b220498ee3e9411" target="_blank" rel="noopener noreferrer">720pai 另一视角 <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <noscript>
+      <div class="noscript">
+        <h1>云上六职</h1>
+        <p>此全景漫游需要启用 JavaScript 与 WebGL，请在浏览器设置中允许后刷新页面。</p>
+      </div>
+    </noscript>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

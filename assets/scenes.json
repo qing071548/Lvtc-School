@@ -1,0 +1,442 @@
+{
+  "site": {
+    "brand": "云上六职",
+    "college": "六安职业技术学院",
+    "collegeEn": "LU'AN VOCATIONAL AND TECHNICAL COLLEGE",
+    "season": "2026 · 秋"
+  },
+  "meta": {
+    "sourceTitle": "2026年入秋的六安职业技术学院",
+    "author": "婉兮",
+    "authorUid": "a55jzreyea2",
+    "sourceUrl": "https://www.720yun.com/vr/2f6je0wyrw1",
+    "published": "2026-09-02",
+    "updated": "2026-09-13",
+    "tourId": "6475981",
+    "officialSite": "https://www.lvtc.edu.cn",
+    "officialVr": "https://www.720pai.net/tour/1b220498ee3e9411",
+    "note": "本站为校园全景影像展示，非学校官方网站。全景影像版权归原作者所有。"
+  },
+  "route": [
+    {
+      "order": 1,
+      "slug": "south-gate",
+      "sourceId": "33188417",
+      "sourceName": "南门（荷花池）附近",
+      "title": "南大门",
+      "short": "南门",
+      "place": "南门广场 · 荷花池",
+      "en": "SOUTH GATE · LOTUS POND",
+      "desc": "从南大门启程，一池荷风把喧闹留在身后。沿正阳路向北望去，教学区、生活区与圆梦湖在浓荫深处依次铺开——这是六职给每位来客的第一眼。",
+      "tags": [
+        "南门广场",
+        "荷花池",
+        "香樟林"
+      ],
+      "initial": {
+        "h": -112.0,
+        "v": -4.0,
+        "fov": 68.0
+      },
+      "north": -107.28,
+      "hotspots": [
+        {
+          "target": "qingtong",
+          "label": "青桐园",
+          "h": -105.53,
+          "v": 12.44
+        },
+        {
+          "target": "zhiqin",
+          "label": "志勤楼",
+          "h": -168.57,
+          "v": 15.94
+        },
+        {
+          "target": "track",
+          "label": "田径场",
+          "h": 147.8,
+          "v": 28.83
+        },
+        {
+          "target": "lake",
+          "label": "圆梦湖",
+          "h": -123.64,
+          "v": 19.36
+        },
+        {
+          "target": "west-gate",
+          "label": "西门",
+          "h": -154.85,
+          "v": 12.15
+        }
+      ],
+      "assets": {
+        "high": "assets/panos/south-gate/pano-6144.jpg",
+        "mid": "assets/panos/south-gate/pano-4096.jpg",
+        "preview": "assets/panos/south-gate/preview.jpg",
+        "thumb": "assets/panos/south-gate/thumb.jpg"
+      }
+    },
+    {
+      "order": 2,
+      "slug": "zhixing",
+      "sourceId": "33188412",
+      "sourceName": "知行楼附近",
+      "title": "知行楼",
+      "short": "知行楼",
+      "place": "知行楼 · 湖畔教学区",
+      "en": "ZHIXING BUILDING · LAKESIDE",
+      "desc": "穿过林荫大道，知行楼在圆梦湖畔展开。灰白立面与一条明快的红相互映衬，楼前广场、湖岸步道与远处教学楼群，拼出校园最有秩序感的一幅画面。",
+      "tags": [
+        "知行楼",
+        "圆梦湖",
+        "中心广场"
+      ],
+      "initial": {
+        "h": -116.0,
+        "v": -8.0,
+        "fov": 74.0
+      },
+      "north": 5.38,
+      "hotspots": [
+        {
+          "target": "south-gate",
+          "label": "南门",
+          "h": 162.58,
+          "v": 11.51
+        },
+        {
+          "target": "qingtong",
+          "label": "青桐园",
+          "h": 18.8,
+          "v": 41.88
+        },
+        {
+          "target": "track",
+          "label": "田径场",
+          "h": -144.42,
+          "v": 8.01
+        },
+        {
+          "target": "lake",
+          "label": "圆梦湖",
+          "h": -171.63,
+          "v": 21.95
+        },
+        {
+          "target": "west-gate",
+          "label": "西门",
+          "h": -99.64,
+          "v": 23.34
+        }
+      ],
+      "assets": {
+        "high": "assets/panos/zhixing/pano-6144.jpg",
+        "mid": "assets/panos/zhixing/pano-4096.jpg",
+        "preview": "assets/panos/zhixing/preview.jpg",
+        "thumb": "assets/panos/zhixing/thumb.jpg"
+      }
+    },
+    {
+      "order": 3,
+      "slug": "qingtong",
+      "sourceId": "33188421",
+      "sourceName": "女寝附近",
+      "title": "青桐园",
+      "short": "青桐园",
+      "place": "女生公寓 · 生活区",
+      "en": "QINGTONG GARDEN · RESIDENCES",
+      "desc": "一排排宿舍楼在香樟与梧桐的掩映下铺开，蓝色球场是这片生活区最鲜亮的底色。晨光、树影与年轻的身影，构成六职最日常也最动人的风景。",
+      "tags": [
+        "青桐园",
+        "女生公寓",
+        "篮球场"
+      ],
+      "initial": {
+        "h": 10.0,
+        "v": -9.0,
+        "fov": 68.0
+      },
+      "north": -63.39,
+      "hotspots": [
+        {
+          "target": "south-gate",
+          "label": "南门",
+          "h": 103.59,
+          "v": 6.36
+        },
+        {
+          "target": "zhixing",
+          "label": "知行楼",
+          "h": 124.04,
+          "v": 30.46
+        },
+        {
+          "target": "track",
+          "label": "田径场",
+          "h": 146.48,
+          "v": 22.67
+        },
+        {
+          "target": "lake",
+          "label": "圆梦湖",
+          "h": 121.31,
+          "v": 8.65
+        },
+        {
+          "target": "west-gate",
+          "label": "西门",
+          "h": -173.57,
+          "v": 4.36
+        }
+      ],
+      "assets": {
+        "high": "assets/panos/qingtong/pano-6144.jpg",
+        "mid": "assets/panos/qingtong/pano-4096.jpg",
+        "preview": "assets/panos/qingtong/preview.jpg",
+        "thumb": "assets/panos/qingtong/thumb.jpg"
+      }
+    },
+    {
+      "order": 4,
+      "slug": "zhiqin",
+      "sourceId": "33188415",
+      "sourceName": "志勤楼附近",
+      "title": "志勤楼",
+      "short": "志勤楼",
+      "place": "志勤楼 · 香樟园",
+      "en": "ZHIQIN BUILDING · CAMPUS LIFE",
+      "desc": "志勤楼旁，香樟园、南苑食堂与成排的男生公寓相依。午后的楼影洒在广场与湖岸，这里是校园烟火气最浓的一隅。",
+      "tags": [
+        "志勤楼",
+        "香樟园",
+        "南苑食堂"
+      ],
+      "initial": {
+        "h": -45.0,
+        "v": -14.0,
+        "fov": 70.0
+      },
+      "north": 6.67,
+      "hotspots": [
+        {
+          "target": "south-gate",
+          "label": "南门",
+          "h": 86.48,
+          "v": 16.67
+        },
+        {
+          "target": "qingtong",
+          "label": "青桐园",
+          "h": 68.0,
+          "v": 10.75
+        },
+        {
+          "target": "track",
+          "label": "田径场",
+          "h": -179.71,
+          "v": 21.8
+        },
+        {
+          "target": "lake",
+          "label": "圆梦湖",
+          "h": 70.32,
+          "v": 28.23
+        },
+        {
+          "target": "west-gate",
+          "label": "西门",
+          "h": -21.24,
+          "v": 22.94
+        }
+      ],
+      "assets": {
+        "high": "assets/panos/zhiqin/pano-6144.jpg",
+        "mid": "assets/panos/zhiqin/pano-4096.jpg",
+        "preview": "assets/panos/zhiqin/preview.jpg",
+        "thumb": "assets/panos/zhiqin/thumb.jpg"
+      }
+    },
+    {
+      "order": 5,
+      "slug": "track",
+      "sourceId": "33188416",
+      "sourceName": "田径场",
+      "title": "田径场",
+      "short": "田径场",
+      "place": "田径场 · 运动区",
+      "en": "ATHLETIC FIELD · TRACK & FIELD",
+      "desc": "红与绿在航拍镜头里格外鲜明。标准跑道环抱茵茵草坪，四周的球场与看台像一圈跳动的音符，记录着每一次起跑、冲刺与喝彩。",
+      "tags": [
+        "田径场",
+        "足球场",
+        "看台"
+      ],
+      "initial": {
+        "h": -52.0,
+        "v": -16.0,
+        "fov": 72.0
+      },
+      "north": 17.38,
+      "hotspots": [
+        {
+          "target": "south-gate",
+          "label": "南门",
+          "h": 103.74,
+          "v": 32.28
+        },
+        {
+          "target": "qingtong",
+          "label": "青桐园",
+          "h": 21.19,
+          "v": 6.05
+        },
+        {
+          "target": "lake",
+          "label": "圆梦湖",
+          "h": 11.6,
+          "v": 20.05
+        },
+        {
+          "target": "west-gate",
+          "label": "西门",
+          "h": -18.03,
+          "v": 19.69
+        }
+      ],
+      "assets": {
+        "high": "assets/panos/track/pano-6144.jpg",
+        "mid": "assets/panos/track/pano-4096.jpg",
+        "preview": "assets/panos/track/preview.jpg",
+        "thumb": "assets/panos/track/thumb.jpg"
+      }
+    },
+    {
+      "order": 6,
+      "slug": "lake",
+      "sourceId": "33188419",
+      "sourceName": "圆梦湖附近",
+      "title": "圆梦湖",
+      "short": "圆梦湖",
+      "place": "圆梦湖 · 湖心栈桥",
+      "en": "YUANMENG LAKE · WATERFRONT",
+      "desc": "圆梦湖像一面落在校园里的镜子，倒映着知行楼的轮廓与流云。木栈桥探入湖心，岸边垂柳与书声相伴，是六职人最爱的散步路线。",
+      "tags": [
+        "圆梦湖",
+        "木栈桥",
+        "湖岸步道"
+      ],
+      "initial": {
+        "h": -82.0,
+        "v": -20.0,
+        "fov": 72.0
+      },
+      "north": -53.9,
+      "hotspots": [
+        {
+          "target": "south-gate",
+          "label": "南门",
+          "h": 124.7,
+          "v": 29.26
+        },
+        {
+          "target": "zhixing",
+          "label": "知行楼",
+          "h": -53.41,
+          "v": 21.72
+        },
+        {
+          "target": "qingtong",
+          "label": "青桐园",
+          "h": -18.32,
+          "v": 13.55
+        },
+        {
+          "target": "zhiqin",
+          "label": "志勤楼",
+          "h": -161.91,
+          "v": 22.63
+        },
+        {
+          "target": "track",
+          "label": "田径场",
+          "h": 168.9,
+          "v": 24.72
+        },
+        {
+          "target": "west-gate",
+          "label": "西门",
+          "h": -128.19,
+          "v": 24.0
+        }
+      ],
+      "assets": {
+        "high": "assets/panos/lake/pano-6144.jpg",
+        "mid": "assets/panos/lake/pano-4096.jpg",
+        "preview": "assets/panos/lake/preview.jpg",
+        "thumb": "assets/panos/lake/thumb.jpg"
+      }
+    },
+    {
+      "order": 7,
+      "slug": "west-gate",
+      "sourceId": "33188420",
+      "sourceName": "西门附近",
+      "title": "西门",
+      "short": "西门",
+      "place": "西门 · 入校石桥",
+      "en": "WEST GATE · BRIDGE & AVENUE",
+      "desc": "西门外的烟火气，与门内的林荫书声只隔一座石桥。桥下河水缓缓流过，笔直的入校大道穿过香樟林，把来客一路引向圆梦湖畔。",
+      "tags": [
+        "西大门",
+        "入校石桥",
+        "林荫大道"
+      ],
+      "initial": {
+        "h": 0.0,
+        "v": -22.0,
+        "fov": 72.0
+      },
+      "north": 69.46,
+      "hotspots": [
+        {
+          "target": "south-gate",
+          "label": "南门",
+          "h": -178.74,
+          "v": 7.5
+        },
+        {
+          "target": "qingtong",
+          "label": "青桐园",
+          "h": 109.94,
+          "v": 7.75
+        },
+        {
+          "target": "zhiqin",
+          "label": "志勤楼",
+          "h": -136.68,
+          "v": 28.72
+        },
+        {
+          "target": "track",
+          "label": "田径场",
+          "h": -116.68,
+          "v": 14.84
+        },
+        {
+          "target": "lake",
+          "label": "圆梦湖",
+          "h": 169.05,
+          "v": 11.83
+        }
+      ],
+      "assets": {
+        "high": "assets/panos/west-gate/pano-6144.jpg",
+        "mid": "assets/panos/west-gate/pano-4096.jpg",
+        "preview": "assets/panos/west-gate/preview.jpg",
+        "thumb": "assets/panos/west-gate/thumb.jpg"
+      }
+    }
+  ]
+}
